@@ -190,6 +190,14 @@ footer a{color:var(--muted)}
   .rv-in{opacity:1;transform:none;transition:none}
   html{scroll-behavior:auto}
 }
+/* 2026-11-30: compact final block, no empty footer, even review grid */
+.final{padding:64px 0}
+.final img{height:52px;margin-bottom:18px}
+.reviews{columns:auto!important;display:grid;gap:20px;grid-template-columns:1fr}
+.reviews>.rv{margin:0}
+@media(min-width:760px){.reviews{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:981px){footer{padding-bottom:30px}}
+.dock.hidecta{transform:translateY(160%)!important;opacity:0!important;pointer-events:none}
 </style>
 </head>
 <body>
@@ -233,6 +241,61 @@ footer a{color:var(--muted)}
 </section>
 
 <!-- REVIEWS -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head rv-in">
+      <span class="kicker">What we do</span>
+      <h2>Homes, rentals and businesses</h2>
+      <p>Residential, commercial and industrial electrical work, from one outlet to a full panel.</p>
+    </div>
+    <div class="svc">
+      <article class="rv-in">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
+        <h3>Installation &amp; repair</h3>
+        <p>New wiring, outlets, switches and fixtures, and fixing the ones that stopped working.</p>
+      </article>
+      <article class="rv-in">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"/></svg></div>
+        <h3>LED lighting</h3>
+        <p>Interior and exterior LED lighting, including storefronts and parking lots.</p>
+      </article>
+      <article class="rv-in">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h3M8 11h3M8 15h3M14 7h2M14 11h2M14 15h2"/></svg></div>
+        <h3>Panels &amp; UPS</h3>
+        <p>Electrical panel and UPS (backup power) installation.</p>
+      </article>
+      <article class="rv-in">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v3l2 2"/></svg></div>
+        <h3>Troubleshooting</h3>
+        <p>Switches, outlets or circuits that stopped working: found, explained and fixed.</p>
+      </article>
+    </div>
+    <p class="svc-foot rv-in"><b>Not sure what you need?</b> Call or text and describe it.</p>
+  </div>
+</section>
+
+<!-- AREA + HOURS -->
+<section style="padding-top:0">
+  <div class="wrap info">
+    <div class="box rv-in">
+      <span class="kicker">Where</span>
+      <h3 style="margin-top:10px">Based in Seminole</h3>
+      <p>Serving Pinellas and the Tampa Bay area, for homeowners, landlords and property managers.</p>
+      <ul class="towns"><li>Seminole</li><li>St. Petersburg</li><li>Tampa</li><li>Sarasota</li><li>and surrounding areas</li></ul>
+    </div>
+    <div class="box rv-in">
+      <span class="kicker">When</span>
+      <div class="open-all" style="margin-top:12px;display:flex"><span class="dot"></span>Open 24 hours</div>
+      <table class="hours" aria-label="Hours">
+        <tr><td>Monday &ndash; Friday</td><td>24 hours</td></tr>
+        <tr><td>Saturday</td><td>24 hours</td></tr>
+        <tr><td>Sunday</td><td>24 hours</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- CALL -->
 <section class="proof" id="reviews">
   <div class="wrap">
     <div class="proof-top">
@@ -306,61 +369,6 @@ footer a{color:var(--muted)}
 </section>
 
 <!-- SERVICES -->
-<section id="services">
-  <div class="wrap">
-    <div class="sec-head rv-in">
-      <span class="kicker">What we do</span>
-      <h2>Homes, rentals and businesses</h2>
-      <p>Residential, commercial and industrial electrical work, from one outlet to a full panel.</p>
-    </div>
-    <div class="svc">
-      <article class="rv-in">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
-        <h3>Installation &amp; repair</h3>
-        <p>New wiring, outlets, switches and fixtures, and fixing the ones that stopped working.</p>
-      </article>
-      <article class="rv-in">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"/></svg></div>
-        <h3>LED lighting</h3>
-        <p>Interior and exterior LED lighting, including storefronts and parking lots.</p>
-      </article>
-      <article class="rv-in">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h3M8 11h3M8 15h3M14 7h2M14 11h2M14 15h2"/></svg></div>
-        <h3>Panels &amp; UPS</h3>
-        <p>Electrical panel and UPS (backup power) installation.</p>
-      </article>
-      <article class="rv-in">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v3l2 2"/></svg></div>
-        <h3>Troubleshooting</h3>
-        <p>Switches, outlets or circuits that stopped working: found, explained and fixed.</p>
-      </article>
-    </div>
-    <p class="svc-foot rv-in"><b>Not sure what you need?</b> Call or text and describe it.</p>
-  </div>
-</section>
-
-<!-- AREA + HOURS -->
-<section style="padding-top:0">
-  <div class="wrap info">
-    <div class="box rv-in">
-      <span class="kicker">Where</span>
-      <h3 style="margin-top:10px">Based in Seminole</h3>
-      <p>Serving Pinellas and the Tampa Bay area, for homeowners, landlords and property managers.</p>
-      <ul class="towns"><li>Seminole</li><li>St. Petersburg</li><li>Tampa</li><li>Sarasota</li><li>and surrounding areas</li></ul>
-    </div>
-    <div class="box rv-in">
-      <span class="kicker">When</span>
-      <div class="open-all" style="margin-top:12px;display:flex"><span class="dot"></span>Open 24 hours</div>
-      <table class="hours" aria-label="Hours">
-        <tr><td>Monday &ndash; Friday</td><td>24 hours</td></tr>
-        <tr><td>Saturday</td><td>24 hours</td></tr>
-        <tr><td>Sunday</td><td>24 hours</td></tr>
-      </table>
-    </div>
-  </div>
-</section>
-
-<!-- CALL -->
 <section class="final" id="call">
   <div class="wrap">
     <img src="assets/logo.png" alt="Doolbar Electrical Contracting Services, LLC" width="410" height="96" loading="lazy">
@@ -417,6 +425,11 @@ footer a{color:var(--muted)}
   var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('shown');io.unobserve(x.target);}})},{rootMargin:'0px 0px -8% 0px'});
   els.forEach(function(e){io.observe(e)});
 })();
+</script>
+<script>
+(function(){var b=document.querySelector('.dock'),c=document.getElementById('call');
+if(!b||!c||!('IntersectionObserver' in window))return;
+new IntersectionObserver(function(e){b.classList.toggle('hidecta',e[0].isIntersecting)},{threshold:0.15}).observe(c);})();
 </script>
 </body>
 </html>
